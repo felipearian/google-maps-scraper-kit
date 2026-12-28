@@ -22,6 +22,12 @@ ready-to-run scripts, and a **Claude skill** so Claude knows exactly how to use 
 
 ---
 
+## See it run
+
+The web UI with made-up results (fictional bakeries in Pinheiros, São Paulo): typing a search and an area, setting the radius on the map, queuing the search, opening a finished one with its pins and filters, and the Painel dashboard with totals and Excel/Sheets export. Nothing was scraped for this recording.
+
+![Maps Kit UI: new search, results on the map and the dashboard](docs/images/gifs/tour.gif)
+
 ## What you get
 
 - 🐳 **One-command local setup** — `docker compose up -d` runs the scraper at `http://localhost:8080`.
